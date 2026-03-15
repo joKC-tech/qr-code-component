@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+:root {
+    --white: #fff;
+    --slate-300: hsl(212, 45%, 89%);
+    --slate-500: hsl(216, 15%, 48%);
+    --slate-900: hsl(218, 44%, 22%);
+}
+
+
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    text-align: center;
+}
+
+main { 
+    height: 100%;
+    background-color: var(--slate-300);
+    display: flex;
+}
+
+#content-container {
+    background-color: var(--white);
+    width: 320px;
+    height: 499px;
+    margin: auto;
+    border-radius: 20px;
+    padding: 16px 16px 40px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    box-shadow: 0 25px 25px 0 rgb(0, 0, 0, .0477);
+}
+
+#qr-code {
+    border-radius: 10px;
+    margin-bottom: 8px;
+    width: 100%;
+    transition: transform 0.3s ease-out;
+
+
+}
+
+#qr-code:hover {
+    transform: scale(1.015);
+}
+
+h1, p { 
+    padding: 0 16px;
+    margin: 0;
+}
+
+h1 {
+    color: var(--slate-900);
+    font-size: 22px;
+    font-weight: bold;
+    line-height: 120%;
+}
+
+p { 
+    color: var(--slate-500);
+    font-size: 15px;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+}
+
+footer {
+    background-color: var(--slate-300);
+    padding: 5px 0;
+}
+
+.attribution {
+    font-size: 11px; text-align: center; 
+    color: var(--slate-900);
+
+}
+
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
