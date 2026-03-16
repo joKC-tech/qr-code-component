@@ -26,8 +26,8 @@ main {
 
 #content-container {
     background-color: var(--white);
-    width: 320px;
-    height: 499px;
+    max-width: 320px;
+    width: 90vw;
     margin: auto;
     border-radius: 20px;
     padding: 16px 16px 40px 16px;
@@ -48,6 +48,9 @@ main {
 
 #qr-code:hover {
     transform: scale(1.015);
+}
+a:focus {
+    border: 2px solid var(--slate-500);
 }
 
 h1, p { 
